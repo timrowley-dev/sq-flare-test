@@ -1,0 +1,24 @@
+{
+  "name": "sq-indexer-test-flare",
+  "version": "0.0.1",
+  "description": "Bare-bones SubQuery indexer for Flare mainnet - dictionary debugging",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "subql build",
+    "codegen": "subql codegen",
+    "start:docker": "docker compose pull && docker compose up --remove-orphans"
+  },
+  "dependencies": {
+    "@ethersproject/abi": "^5.8.0",
+    "@ethersproject/bignumber": "^5.8.0",
+    "@ethersproject/providers": "^5.8.0",
+    "@subql/common-ethereum": "latest",
+    "@subql/types-core": "latest",
+    "@subql/types-ethereum": "latest"
+  },
+  "devDependencies": {
+    "@subql/cli": "latest",
+    "ethers": "^5.8.0",
+    "typescript": "^5.0.0"
+  }
+}

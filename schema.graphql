@@ -1,0 +1,14 @@
+type Reward @entity {
+  id: ID! # Transaction hash
+  beneficiary: Address!
+  rewardOwner: Address!
+  recipient: Address!
+  rewardEpochId: Int! @index
+  claimType: Int!
+  amount: BigInt!
+  blockHeight: BigInt!
+}
+
+type Address @entity {
+  id: ID! # address lowercase
+}
